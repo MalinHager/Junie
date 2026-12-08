@@ -24,6 +24,7 @@ Besvara följande för varje uppgift (1-4) du/ni hunnit med:
 
 ## Reflektion
 
-1. Var var AI:n till mest nytta, och var gjorde den mest fel?
-2. Hur visste du att koden var rätt? Vad betydde testerna för det?
-3. Vad skulle du behöva kunna för att arbeta så här på ett jobb, som du inte kunde före kursen?
+1. Var var AI:n till mest nytta, och var gjorde den mest fel? Jag tyckte den gjorde ett bra jobb, men jag hann bara till uppgift 2.
+2. Hur visste du att koden var rätt? Vad betydde testerna för det? Det bev iaf inte några fel när jag körde uppgiftr nr 1 testerna, men när jag körde uppgift nr 2 fick jag nått felmeddelande men det hann jag inte kolla vad var. Men sen tykte jag att koden såg bra ut. 
+3. Vad skulle du behöva kunna för att arbeta så här på ett jobb, som du inte kunde före kursen? Ha jobbat med Java förut, så man vet hur det ska se ut. Jag skulle nog inte lita på mej ännu att det blir helt rätt utan att trippelkolla med andra källor. 
+Men man har ju fått ett litet humm om hur d ska se ut och kunna läsa lite vad en kod gör. Det är svårare att skriva en själv, och det underlättare ju en sån här shat Ai väldigt mycket.
